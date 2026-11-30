@@ -1,2 +1,2 @@
-# Visitor-Photo-Slideshow
-Visitor Photo Slideshow Application – Assignment 1
+# visitor-photo-slideshow
+Visitor Photo Slideshow System LLM Assignment
